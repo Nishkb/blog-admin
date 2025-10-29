@@ -1,0 +1,33 @@
+/* Layout matching blue/orange admin mockups */
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: #e6f0fb; }
+
+.app-container { width: 100%; min-height: 100vh; margin: 0; border: 2px solid #4a77a8; background: #6fa3d6; padding: 16px; display: flex; flex-direction: column; }
+.navbar { background: #5593c6; border: 2px solid #4a77a8; padding: 12px; text-align: center; color: #fff; font-weight: 600; }
+
+.main-content { display: flex; gap: 16px; margin-top: 16px; }
+.sidebar { width: 240px; background: #4f79b2; border: 2px solid #3f6a9a; padding: 16px; color: #fff; display: flex; flex-direction: column; gap: 12px; }
+.sidebar a { color: #fff; text-decoration: none; padding: 8px 10px; border: 1px solid #3f6a9a; background: #436da4; border-radius: 2px; }
+.sidebar a:hover { background: #3a6297; }
+
+.content-area { flex: 1; background: #4169a9; border: 2px solid #3b5f9a; padding: 16px; min-height: 480px; }
+.panel { background: #5e8ec6; border: 2px solid #3b5f9a; padding: 16px; }
+.panel-title { background: #e77d2f; color: #1c2a44; font-weight: 700; text-align: center; padding: 10px; border: 2px solid #b76322; margin-bottom: 16px; }
+
+.footer { margin-top: 16px; background: #4f79b2; color: #fff; border: 2px solid #3f6a9a; text-align: center; padding: 12px; }
+
+/* Forms */
+.form-grid { display: flex; flex-direction: column; gap: 14px; }
+.form-row input, .form-row textarea, .form-row select { width: 100%; padding: 12px; font-size: 16px; color: #fff; background: #4f79b2; border: 2px solid #3b5f9a; border-radius: 2px; outline: none; }
+.form-row input::placeholder, .form-row textarea::placeholder { color: #cfe3ff; }
+.form-row input:focus, .form-row textarea:focus { border-color: #e77d2f; background: #496fa8; }
+.submit-btn { background: #5db042; color: #fff; border: none; padding: 12px 18px; font-weight: 700; border-radius: 2px; cursor: pointer; }
+.submit-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* Tables */
+.table-wrap { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; background: #5e8ec6; border: 2px solid #3b5f9a; }
+.table th, .table td { border: 1px solid #3b5f9a; padding: 10px; color: #fff; }
+.table thead th { background: #e77d2f; color: #1c2a44; }
+.table tbody tr:nth-child(even) { background: #4f79b2; }

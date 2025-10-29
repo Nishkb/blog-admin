@@ -1,0 +1,16 @@
+/* Minimal base reset to avoid conflicting with App.css theme */
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
